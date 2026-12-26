@@ -18,3 +18,5 @@ the largest subsets to finish in the remaining steps, and uncovered masks
 that already failed with at least as many steps left are remembered and
 never retried. The first limit that admits a cover is the exact minimum,
 and an element in no subset answers -1 before any searching.
+
+Entered in the [make.fun bounty](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918).
